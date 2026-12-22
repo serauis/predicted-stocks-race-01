@@ -114,7 +114,7 @@ class Api:
             req = urllib.request.Request(url, data=body, method=method)
             req.add_header("Authorization", f"Bearer {self.key}")
             req.add_header("Content-Type", "application/json")
-            req.add_header("User-Agent", "predicted-stocks-race-bot/1.0")
+            req.add_header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36")
             try:
                 with urllib.request.urlopen(req, timeout=20) as resp:
                     text = resp.read().decode("utf-8", "replace")
